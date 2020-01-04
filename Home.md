@@ -1,6 +1,8 @@
 Welcome to the JasmineUnitTesting wiki!
 
 ### Important 
+[[1. Commands]]
+### Module 2
 [[1. M1 Overview]]<br>[[2. Why unit test]]<br>[[3. The trouble with unit test]]
 
 ### Module 2
